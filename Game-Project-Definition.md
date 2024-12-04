@@ -5,7 +5,9 @@ UNCERTIFIED is a simulation game. Players take control of a chiropractic busines
 
 ## Main features
 ### Design pillars
-...
+* **Simple Action, Explosive Results**: Take the most mediocre actions and turn up the exaggeration
+* **Influencer**: Players star in their own stream to gain following and impact, at the cost of the victimized patient
+* **Relatable yet expressive**: Stick to simplest forms to express emotions and reactions
 ### Game mechanics
 - Mini-games, such as cracking joints and responding to patient requests
 - Recording patient's reaction 
