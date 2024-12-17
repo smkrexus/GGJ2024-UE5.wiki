@@ -10,13 +10,14 @@ UNCERTIFIED is a simulation game. Players take control of a chiropractic busines
 * **Relatable yet expressive**: Stick to simplest forms to express emotions and reactions
 
 ### Game mechanics
-* Mini-games, such as cracking joints and responding to patient requests
-* Recording patient's reaction 
+* Mini-games related to cracking joints
+* Responding to requests of patients
+* Engage with your live audience through your stream to gain following & ratings
 
 ### Visual style
-The game's aesthetic reflects an exaggerated, cartoonish take on chiropractor life, designer to evoke humor while maintaining clarity and accessibility.
+* Laid-back: Avoid serious or realistic interpretations, opt for relatable graphics of the capabilities of an average person
 * Bright, vibrant colors: playful and cheerful atmosphere
-* Exaggerated reactions: reinforce the game's comedic undertones and reminiscent of animated television series
+* What it looks vs What it feels: Express internal feelings, emotions or actions through an external lens, similar to animated television series
 
 ## Target audience
 | Player        | Why          | Appeal       |
