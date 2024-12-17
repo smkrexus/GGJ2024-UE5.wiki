@@ -31,6 +31,13 @@ Serves as a compilation of key information to setup data in Unreal
 6. Emote Pack can now be used in BP_MiniGame<br>
 ![image](https://github.com/user-attachments/assets/7e63a025-29d3-4a23-9780-7ec6a7de45ef)
 
+## Reactions
+Reactions are specific to the emote pack and can be used in a mix & match fashion with some restrictions
+1. Create a new sub-folder in your emote folder /Game/Blueprints/HUD/Emotes/Packs/[PackName]/Reactions
+2. Add new emote reaction widgets extending from WBP_EmoteReaction_Base Naming: WBP_EmoteReaction_[PackName]_[ID]-[Emotion]
+3. Set your reaction image and size (128px)<br>
+![image](https://github.com/user-attachments/assets/880f2a6b-36f0-4459-9584-42071ea84082)
+
 ## Emote Widget Setup
 1. Set your desired tile map grid, texture and index for each of your widgets<br>
 ![image](https://github.com/user-attachments/assets/640df5a1-33c7-4d53-ac4e-c3c31eb096eb)
