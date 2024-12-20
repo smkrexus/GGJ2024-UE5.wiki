@@ -73,12 +73,24 @@ Reactions are specific to the emote pack and can be used in a mix & match fashio
 5. Add the control rig intended to pose the character
 <br>![image](https://github.com/user-attachments/assets/9c75fc13-2482-4a61-a2fa-f0c3ad5ffa3d)
 
-6. You must be in Animation Mode in order to view & pose the control rig
+6. You must be in Animation Mode in order to view & pose the control rig. Remember to save your sequence regularly
 <br>![image](https://github.com/user-attachments/assets/b2a88f39-0df8-4427-ab60-97476f344b35)
 
 ## Export your sequence
+1. Once you are done posing, right click "Tutorial_TPP" or your character in the sequencer. Select Bake Animation Sequence
+<br>![image](https://github.com/user-attachments/assets/cdc13f78-196f-415a-83b6-9ef2b5daf6bd)
+
+2. Select save path and name your animation sequence. Naming convention AS_Patient_[Animation]_[Counter]. Click export and save your animation
+<br>![image](https://github.com/user-attachments/assets/44a21664-3882-46af-a227-0f036b3b4284)
 
 ## Add into pose list
+1. Navigate to BP_Patient -> PatientPoseManager component -> PoseData. Choose to update existing or use new pose data
+<br>![image](https://github.com/user-attachments/assets/6de87361-a151-4e88-8e3a-487d5d498347)
 
+2. Add a new entry to the data table. Add the related data for animation and set the ID to 1 more than previous
+<br>![image](https://github.com/user-attachments/assets/ad069560-4ccf-4d16-8463-1060b82f9134)
+<br>![image](https://github.com/user-attachments/assets/9d1befe6-c492-434c-8176-81b4a6111ca8)
 
-
+3. You should now see the context menu filled with your new pose. Clicking the button will change the patient's pose to the newly added pose
+<br>![image](https://github.com/user-attachments/assets/dac69175-ca5d-4c6a-a976-44f9b944dadf)
+<br>![image](https://github.com/user-attachments/assets/d1c3f55d-23ac-4618-9970-e2a0ec981a81)
