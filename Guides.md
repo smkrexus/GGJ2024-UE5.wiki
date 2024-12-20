@@ -59,3 +59,26 @@ Reactions are specific to the emote pack and can be used in a mix & match fashio
 
 # Mini Games
 ## Finishers
+
+# Patient Poses
+## Level Sequence Setup
+1. Open /Content/Skeletal/L_Gym_PatientSequences.umap
+2. Create a new level sequence in Sequences sub-folder
+3. Drag into scene, click open Level Sequencer. This will open up the sequencer window
+<br>![image](https://github.com/user-attachments/assets/2dcfa911-fa3a-4bce-a3d5-b9b3cd4716a9)
+
+4. Add the intended character into sequencer. Eg. Tutorial_TPP
+<br>![image](https://github.com/user-attachments/assets/5281a229-c37c-44c4-bef4-e6a80951009c)
+
+5. Add the control rig intended to pose the character
+<br>![image](https://github.com/user-attachments/assets/9c75fc13-2482-4a61-a2fa-f0c3ad5ffa3d)
+
+6. You must be in Animation Mode in order to view & pose the control rig
+<br>![image](https://github.com/user-attachments/assets/b2a88f39-0df8-4427-ab60-97476f344b35)
+
+## Export your sequence
+
+## Add into pose list
+
+
+
