@@ -57,8 +57,65 @@ Reactions are specific to the emote pack and can be used in a mix & match fashio
 6. Customise effects. These can be set for overlay or face only <br>
 ![image](https://github.com/user-attachments/assets/6d90a3a4-6e95-4ccd-b383-f759766ae89c)
 
-# Mini Games
-## Finishers
+# Finishers
+## Creating a Finisher Set
+1. Add a new sub-folder in /Game/Assets/VFX/Finisher/Sets/[SetName]
+2. Create a new level sequence for your finisher. Naming LS_Finisher_[Type]_[Index]
+<br>![image](https://github.com/user-attachments/assets/0ae100d3-e290-4841-841a-c309a6c918b8)
+
+## Level Sequence Setup
+1. Open /Content/Skeletal/L_Gym_PatientSequences.umap
+2. Drag into scene at origin for cleaner positional reference, click open level Sequencer
+<br>![image](https://github.com/user-attachments/assets/33246d03-5c3e-42d6-a5ec-68074e6c7030)
+
+3. Add your character into sequencer. Since the subject is patient. Select BP_Patient
+<br>![image](https://github.com/user-attachments/assets/2b76e2a7-e4d1-47b0-bf5b-8c2b4a5946b5)
+
+4. Set an animation for the character. See it in editor by changing animation mode. Remember to have this track muted for game use! 
+<br>![image](https://github.com/user-attachments/assets/cc8bb6a5-1cb5-496e-947a-b3009cb8cb55)
+<br>![image](https://github.com/user-attachments/assets/6b92cc1b-d4bb-4cb9-bc73-3e041ebf07e2)
+
+5. Create a camera cut & update the standard camera settings if desired
+<br>![image](https://github.com/user-attachments/assets/3841b31f-5ce6-4a33-aac0-6280b5fa3c55)
+<br>![image](https://github.com/user-attachments/assets/40f7bf0d-0878-4077-a271-f164bc10e0cf)
+
+6. Create your camera animation by adding animation keys. Try to keep within 60 frames. Preview using the camera cut viewport lock button
+<br>![image](https://github.com/user-attachments/assets/8f4b7100-122c-4caa-9527-604afbe5e31c)
+<br>![image](https://github.com/user-attachments/assets/bffc06b2-5089-4ea9-80e9-e1585eacd908)
+
+## Post Process Background
+1. Create a post process volume in scene
+<br>![image](https://github.com/user-attachments/assets/5e4237d1-ea74-4fb2-a431-dffddb797e82)
+
+2. Set required settings. Unbounded + Post Process Material from /Game/Assets/VFX/PostProcess
+<br>![image](https://github.com/user-attachments/assets/4e6a36fb-5280-4387-84f5-0e8a87ef3632)
+<br>![image](https://github.com/user-attachments/assets/ce72d564-ef7d-4d09-9d18-32e87ec38dff)
+
+3. Open your level sequence. Add the post process volume and convert to spawnable
+<br>![image](https://github.com/user-attachments/assets/418ac30d-7abc-413c-93c2-3bc232c67a03)
+
+## Scripting Setup
+1. Add tag binding "Target" to BP_Patient
+<br>![image](https://github.com/user-attachments/assets/3d1c355b-a608-4817-8f28-8f2ebff748aa)
+<br>![image](https://github.com/user-attachments/assets/14a161f8-9e4d-48dc-9432-21a8e8f4984b)
+
+2. Add 2 event triggers from BP_Patient at start and end. Bind both to SetRenderCustom (Enabled / Disabled) respectively)
+<br>![image](https://github.com/user-attachments/assets/eb633caf-ef02-41ac-870f-f4a6d84d75a1)
+<br>![image](https://github.com/user-attachments/assets/35447f97-ab59-40c9-b85e-08ad800bcc54)
+
+3. Add 2 event triggers on skeletal mesh. Bind to set animation mode (Asset / Blueprint) respectively
+<br>![image](https://github.com/user-attachments/assets/89d95b06-6111-40be-ac2a-aef9c0bd8993)
+<br>![image](https://github.com/user-attachments/assets/05ddb0cf-7c69-4386-92e7-f1292d169400)
+
+## Add to FinisherSetData
+1. Open exisitng data asset or create new data asset from PDA_FinisherSetData
+<br>![image](https://github.com/user-attachments/assets/23a1eaee-eca6-4db1-931e-d7111cc249b4)
+
+2. Add your entry and define your finisher effect and related transition. Use transitions from /Game/Assets/VFX/UI
+<br>![image](https://github.com/user-attachments/assets/28c1072f-847d-4359-ba75-05e3690a3eb4)
+
+3. Add your data asset (if new finisher set) to BP_MiniGame FinisherHandlerComponent. CollectionTags = Rating to display finisher
+<br>![image](https://github.com/user-attachments/assets/546fdf14-0ff0-4560-afa4-e6a3cdbd1680)
 
 # Patient Poses
 ## Level Sequence Setup
