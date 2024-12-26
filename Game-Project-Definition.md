@@ -26,3 +26,35 @@ UNCERTIFIED is a simulation game. Players take control of a chiropractic busines
 | Content Creators | Potential for funny moments provides entertaining content | Game's simplicity allows for engaging content |
 | Professionals | See a parody of their profession | Offers comic relief |
 | `Add Player`        | `Add Why`          | `Add Appeal`       |
+
+## Goals:
+* Increase clinic rating
+* Increase views, likes
+* Increase followers
+* Unlock patients, emotes, finishers
+* Unlock equipment (ASMR, lighting)
+
+## Game Loop
+### Choose scenario
+* Each scenario comes with own challenges and rewards
+* Each scenario is "one day's worth of job"
+* There may be one or more patients in each scenario
+* Each day is one hour, player can end day early
+***
+### 1. Invite patient
+* Patient(s) may be seated around the scenario, interact to choose table
+
+### 2. Examine patient
+* Identify pain points of patient (truncated set)
+* Use equipment on pain points to relieve tension
+* Makes weird sounds
+
+### 3. Start Session
+* Crack joints, views/likes/followers increases
+* Optional requests from patients, happiness increases
+* Max 10 min, clinic rating calculated. Players can extend without additional rewards
+
+### 4. Reset chiropractor table
+* Table is unable to be selected until cleaned
+* Clean table with mini-game
+* Find new patient and repeat step 1 until day completes
