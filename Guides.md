@@ -61,18 +61,21 @@ Reactions are specific to the emote pack and can be used in a mix & match fashio
 ## Creating a Finisher Set
 1. Add a new sub-folder in /Game/Assets/VFX/Finisher/Sets/[SetName]
 2. Create a new level sequence for your finisher. Naming LS_Finisher_[Type]_[Index]
-<br>![image](https://github.com/user-attachments/assets/0ae100d3-e290-4841-841a-c309a6c918b8)
 
 ## Level Sequence Setup
 1. Open /Content/Skeletal/L_Gym_PatientSequences.umap
 2. Drag into scene at origin for cleaner positional reference, click open level Sequencer
 <br>![image](https://github.com/user-attachments/assets/33246d03-5c3e-42d6-a5ec-68074e6c7030)
 
-3. Add your character into sequencer. Since the subject is patient. Select BP_Patient
+3. Add your character into sequencer depending on finisher type<br>
+Fixed Origin: BP_Camera_Target_Example (simple - Convert to Spawnable)
+World Space: BP_Patient (advanced - Binding Required)
 <br>![image](https://github.com/user-attachments/assets/2b76e2a7-e4d1-47b0-bf5b-8c2b4a5946b5)
 
-4. Set an animation for the character. See it in editor by changing animation mode. Remember to have this track muted for game use! 
+4. Set an animation for the character
 <br>![image](https://github.com/user-attachments/assets/cc8bb6a5-1cb5-496e-947a-b3009cb8cb55)
+
+If using BP_Patient or any actor with Animation Blueprint, you need to add this track below to view in editor. Remove this when you're done
 <br>![image](https://github.com/user-attachments/assets/6b92cc1b-d4bb-4cb9-bc73-3e041ebf07e2)
 
 5. Create a camera cut & update the standard camera settings if desired
@@ -84,6 +87,7 @@ Reactions are specific to the emote pack and can be used in a mix & match fashio
 <br>![image](https://github.com/user-attachments/assets/bffc06b2-5089-4ea9-80e9-e1585eacd908)
 
 ## Post Process Background
+_For Fixed Origin_
 1. Create a post process volume in scene
 <br>![image](https://github.com/user-attachments/assets/5e4237d1-ea74-4fb2-a431-dffddb797e82)
 
@@ -95,6 +99,7 @@ Reactions are specific to the emote pack and can be used in a mix & match fashio
 <br>![image](https://github.com/user-attachments/assets/418ac30d-7abc-413c-93c2-3bc232c67a03)
 
 ## Scripting Setup
+_For World Space_
 1. Add tag binding "Target" to BP_Patient
 <br>![image](https://github.com/user-attachments/assets/3d1c355b-a608-4817-8f28-8f2ebff748aa)
 <br>![image](https://github.com/user-attachments/assets/14a161f8-9e4d-48dc-9432-21a8e8f4984b)
