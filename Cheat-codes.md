@@ -4,11 +4,11 @@ Example:
 <br><img src="https://github.com/user-attachments/assets/c5f970d2-4760-407c-921a-19c84d577ac0" width="500"/>
 
 ## Gameplay codes
-|Code|Parameter|Result|
-|---|---|---|
-| DEV_DisableJointRequirement |  Enable/Disable: 0/1 or true/false | Bypass requirements when interacting with joints |
-| DEV_LockMiniGameRating  |  Bad/Good/Excellent: 0/1/2 |  Lock mini game rating when it ends based on given input |
-| DEV_UnlockMiniGameRating  | - | Disables LockMiniGameRating cheat  |
+|Code|Input Parameter|Options|Result|
+|---|---|---|---|
+| DEV_DisableJointRequirement |  0/1 or true/false | Enable/Disable | Bypass requirements when interacting with joints |
+| DEV_LockMiniGameRating  | 0/1/2 | Bad/Good/Excellent  |  Lock mini game rating when it ends based on given input |
+| DEV_UnlockMiniGameRating  |  |  | Disables LockMiniGameRating cheat  |
 
 
 ## Adding Cheats
