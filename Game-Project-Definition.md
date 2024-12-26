@@ -50,7 +50,7 @@ UNCERTIFIED is a simulation game. Players take control of a chiropractic busines
 * Makes weird sounds
 
 ### 3. Start Session
-* Crack joints, views/likes/followers increases
+* Use equipment or crack joints, views/likes/followers increases
 * Optional requests from patients, happiness increases
 * Max 10 min, clinic rating calculated. Players can extend without additional rewards
 
@@ -58,3 +58,8 @@ UNCERTIFIED is a simulation game. Players take control of a chiropractic busines
 * Table is unable to be selected until cleaned
 * Clean table with mini-game
 * Find new patient and repeat step 1 until day completes
+
+### Side Actions
+* Search for equipment around the area
+* Refill equipment (such as water / batteries)
+* Audience requests / votes
