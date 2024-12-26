@@ -7,17 +7,17 @@ Example:
 |Code|Parameter|Result|
 |---|---|---|
 | DEV_DisableJointRequirement |  Enable/Disable: 0/1 or true/false | Bypass requirements when interacting with joints |
-|   |   |   |
-|   |   |   |
+| DEV_LockMiniGameRating  |  Bad/Good/Excellent: 0/1/2 |  Lock mini game rating when it ends based on given input |
+| DEV_UnlockMiniGameRating  | - | Disables LockMiniGameRating cheat  |
 
 
 ## Adding Cheats
-1. Create an exec function<br>
-![image](https://github.com/user-attachments/assets/88350bce-a6b5-4b27-b15d-28afcd17339c)
+1. Create an exec function. This function must be in GameMode, not in a component in GameMode / seperate actor
+<br>![image](https://github.com/user-attachments/assets/88350bce-a6b5-4b27-b15d-28afcd17339c)
 
-2. Add / Remove cheat flag on GM_GGJ2024_Base (GameMode)<br>
-![image](https://github.com/user-attachments/assets/65c54222-7547-497e-9178-70eeca5394b7)
+2. Add / Remove cheat flag on GM_GGJ2024_Base (GameMode)
+<br>![image](https://github.com/user-attachments/assets/65c54222-7547-497e-9178-70eeca5394b7)
 
-3. Verify cheat using IsCheatEnabled through BPI_CheatInterface on GameMode<br>
-![image](https://github.com/user-attachments/assets/9cab83f0-4c9b-455c-8e6b-576928d9cfd9)
+3. Verify cheat using IsCheatEnabled through BPI_CheatInterface on GameMode
+<br>![image](https://github.com/user-attachments/assets/9cab83f0-4c9b-455c-8e6b-576928d9cfd9)
 
