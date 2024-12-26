@@ -40,11 +40,11 @@ UNCERTIFIED is a simulation game. Players take control of a chiropractic busines
 * There may be one or more patients in each scenario
 * Each day is one hour, player can end day early
 ***
-### 1. Invite patient & Examine patient
+### 1. Invite & Examine patient
 * Patient(s) may be seated around the scenario, interact to choose table
 * Identify pain points of patient (truncated set)
 * Use equipment on pain points to increase comfort
-* Makes weird sounds
+* Makes weird sounds, views/likes/followers increases
 
 ### 2. Start Session
 * Use equipment or crack joints, views/likes/followers increases
