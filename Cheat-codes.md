@@ -9,6 +9,7 @@ Example:
 | DEV_DisableJointRequirement |  0/1 or true/false | Enable/Disable | Bypass requirements when interacting with joints |
 | DEV_LockMiniGameRating  | 0/1/2 | Bad/Good/Excellent  |  Lock mini game rating when it ends based on given input |
 | DEV_UnlockMiniGameRating  |  |  | Disables LockMiniGameRating cheat  |
+| DEV_SetTimeScale | 0 - 10 | Time speed factor | Change time scaling for custom components, does not change world time scale |
 
 
 ## Adding Cheats
