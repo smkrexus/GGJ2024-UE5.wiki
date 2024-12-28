@@ -1,4 +1,25 @@
 Serves as a compilation of key information to setup data in Unreal
+# Interaction
+## Component & Collision Setup
+1. Create a box component (or any primitive component with collision settings)
+2. Set to Custom_InteractionArea
+<br>![image](https://github.com/user-attachments/assets/685ccd42-a050-4117-b06a-2305f2e42c12)
+
+3. Add unique component tag beginning with Interact.[Description]. Required for line trace to search for the exact InteractComponent
+<br>![image](https://github.com/user-attachments/assets/b74c3ce5-c7e8-4383-981f-681b3325e9d8)
+
+## Blueprint Setup
+1. Add InteractAreaComponent to your actor BP
+2. Use function "AssignArea" of InteractAreaComponent and link your collision
+<br>![image](https://github.com/user-attachments/assets/a7781660-8464-47a0-bea1-be8c4daf3219)
+
+## Data Setup
+1. New data asset extending from InteractableInfoData. Use this asset in InteractAreaComponent
+<br>![image](https://github.com/user-attachments/assets/b9717c42-0c55-4164-bc34-a45c1234a8d0)
+
+2. Fill in your interaction info
+<br>![image](https://github.com/user-attachments/assets/9af35f5e-9d24-4a5e-8176-c8417fca375a)
+
 # Emotes
 ## Initial Setup
 ![image](https://github.com/user-attachments/assets/6280cc33-a213-42ff-86f4-76eab89f9449)
