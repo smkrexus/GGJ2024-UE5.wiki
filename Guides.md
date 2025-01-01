@@ -56,6 +56,8 @@ Serves as a compilation of key information to setup data in Unreal
 Reactions are specific to the emote pack and can be used in a mix & match fashion with some restrictions
 1. Create a new sub-folder in your emote folder /Game/Blueprints/HUD/Emotes/Packs/[PackName]/Reactions
 2. Add new emote reaction widgets extending from `WBP_EmoteReaction_Base` Naming: WBP_EmoteReaction_[PackName]_[ID]-[Emotion]
+![image](https://github.com/user-attachments/assets/435ae86c-6b00-4381-9d92-09e1650267db)
+
 3. Set your reaction image and size (128px)<br>
 ![image](https://github.com/user-attachments/assets/880f2a6b-36f0-4459-9584-42071ea84082)
 
