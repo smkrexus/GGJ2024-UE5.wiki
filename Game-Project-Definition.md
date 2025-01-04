@@ -30,6 +30,7 @@ UNCERTIFIED is a simulation game. Players take control of a chiropractic busines
 ## Goals:
 * Increase views, likes, followers during session
 * Increase influence level through session & patient reviews
+* Start local, go global and be invited to home of influential person
 * Unlock patients, emotes, finishers - Main Menu
 * Unlock equipment (ASMR, lighting) - Main Menu
 
