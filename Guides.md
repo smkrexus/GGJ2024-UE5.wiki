@@ -80,7 +80,8 @@ Reactions are specific to the emote pack and can be used in a mix & match fashio
 6. Customise effects. These can be set for overlay or face only <br>
 ![image](https://github.com/user-attachments/assets/6d90a3a4-6e95-4ccd-b383-f759766ae89c)
 
-> **Add step on how to rotate AND translate face**
+> [!CAUTION]
+> **Missing step on how to rotate AND translate face**
 > ![image](https://github.com/user-attachments/assets/0c421a13-594b-4e58-b5c3-9b06087c5e13)
 
 
