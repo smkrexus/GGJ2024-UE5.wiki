@@ -23,13 +23,6 @@ Below are the refill station status that communicates:
 ![Image](https://github.com/user-attachments/assets/bc045ad6-32e5-4378-b9ed-c57f6e79105c)
 
 
-### Update each button to have audio as needed. Tweak any other settings as needed [#100](https://github.com/smkrexus/GGJ2024-UE5/issues/100)
-Find `WBP_Button_Base` then add audio in sound click and sound hover
-
-![image](https://github.com/user-attachments/assets/a266af10-8d28-45aa-a88d-8c12170ef2eb)
-
-![Image](https://github.com/user-attachments/assets/4f81f33e-1581-49ef-a18c-c0483955f5e7)
-
 ### Change refill poster look [#107](https://github.com/smkrexus/GGJ2024-UE5/issues/107)
 Naming convention for texture maps, D = Diffuse (Color), E = Emissive (Glow)
 
@@ -42,3 +35,11 @@ Change default parameters of refill station poster look
 Refill station can determine poster material and transforms per instance
 
 ![Image](https://github.com/user-attachments/assets/eee3d462-6b23-4faf-82dd-52db6e8e47e3)
+
+
+### Update each button to have audio as needed. Tweak any other settings as needed [#100](https://github.com/smkrexus/GGJ2024-UE5/issues/100)
+Find `WBP_Button_Base` then add audio in sound click and sound hover
+
+![image](https://github.com/user-attachments/assets/a266af10-8d28-45aa-a88d-8c12170ef2eb)
+
+![Image](https://github.com/user-attachments/assets/4f81f33e-1581-49ef-a18c-c0483955f5e7)
