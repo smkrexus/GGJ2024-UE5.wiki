@@ -9,6 +9,14 @@ Edit values in B_MiniGameStateComponent_BoneTwister
 > [!NOTE]
 > Use ctrl + P to quickly search blueprints
 
+### Change material color of unsupported item [#114](https://github.com/smkrexus/GGJ2024-UE5/issues/114)
+Find `MI_BasicTranslucent_Interact_Unsupported`
+
+![Image](https://github.com/user-attachments/assets/cbb7ce89-59e7-4f8c-9f8b-a4365ddc0e9d)
+
+![Image](https://github.com/user-attachments/assets/ec6c4b2d-986b-437c-8420-0fc547db949c)
+
+
 ### Change the color of refill station states [#113](https://github.com/smkrexus/GGJ2024-UE5/issues/113)
 Each station gets to define their own colors. These colors are station specific, a separate task needs to be added for displaying on equipment to match the color 
 
