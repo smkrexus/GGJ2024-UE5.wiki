@@ -6,8 +6,25 @@ Edit values in B_MiniGameStateComponent_BoneTwister
 ![image](https://github.com/user-attachments/assets/aa534373-8f0e-4504-957f-5e3e25e0c7a0)
 
 ## Art
+> [!NOTE]
+> Use ctrl + P to quickly search blueprints
+
+### Change the color of refill station states [#113](https://github.com/smkrexus/GGJ2024-UE5/issues/113)
+Each station gets to define their own colors. These colors are station specific, a separate task needs to be added for displaying on equipment to match the color 
+
+![Image](https://github.com/user-attachments/assets/65869a3a-dbb1-4fec-bc17-b9b353ccf341)
+
+Below are the refill station status that communicates:
+* Default - Match item color type
+* Incompatible item - Red
+* Compatible item - Same as Default
+* Completed - Complete refilling the item
+
+![Image](https://github.com/user-attachments/assets/bc045ad6-32e5-4378-b9ed-c57f6e79105c)
+
+
 ### Update each button to have audio as needed. Tweak any other settings as needed [#100](https://github.com/smkrexus/GGJ2024-UE5/issues/100)
-Use ctrl + P and find `WBP_Button_Base` then add audio in sound click and sound hover
+Find `WBP_Button_Base` then add audio in sound click and sound hover
 
 ![image](https://github.com/user-attachments/assets/a266af10-8d28-45aa-a88d-8c12170ef2eb)
 
