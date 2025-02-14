@@ -1,13 +1,34 @@
 ## Game Design
+### Keybindings [#111](https://github.com/smkrexus/GGJ2024-UE5/issues/111)
+| Action    | Keyboard | Controller |
+| -------- | ------- | ------- |
+| Move  | WASD    | -     |
+| Look around | Mouse move     | -     |
+| Speak to patient | Hold E     | -     |
+| Interact | F     |
+| - | -     | -     |
+
+### Items color category [#116](https://github.com/smkrexus/GGJ2024-UE5/issues/116)
+| Blue    | Yellow |
+| -------- | ------- |
+| Hair Curler  | Bonecracker    |
+| Massage Gun | -     |
+| - | -     |
+
 ### Balance values for pressure mini game to reduce frustration and button mashing [#99](https://github.com/smkrexus/GGJ2024-UE5/issues/99#event-16156322110)
 
-Edit values in B_MiniGameStateComponent_BoneTwister
+Edit values in `B_MiniGameStateComponent_BoneTwister`
 
 ![image](https://github.com/user-attachments/assets/aa534373-8f0e-4504-957f-5e3e25e0c7a0)
 
 ## Art
 > [!NOTE]
 > Use ctrl + P to quickly search blueprints
+
+### Equipment charging states [#115](https://github.com/smkrexus/GGJ2024-UE5/issues/115)
+can define icon / color of UI through `DT_ItemRefillSets`
+
+![Image](https://github.com/user-attachments/assets/0de6b86c-6730-4bf3-9c97-8773f1181c3f) 
 
 ### Change material color of unsupported item [#114](https://github.com/smkrexus/GGJ2024-UE5/issues/114)
 Find `MI_BasicTranslucent_Interact_Unsupported`
