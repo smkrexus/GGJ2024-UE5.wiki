@@ -83,9 +83,8 @@ UNCERTIFIED is a simulation game. Players take control of a chiropractic busines
 ### Real-time:
 
 **`View Rate`**
-* Each follower gives a set / variable amount of `View Rate`
-* Rare Special followers give increased amount of `View Rate` and can be seen populating the screen
-* Rare followers only exist for the duration of the day they followed
+* Each `Follower` gives a set / variable amount of `View Rate`
+* Followers can be seen populating the screen
 
 **`Influence`**
 * Earning views through `View Rate` adds `Influence`, similar to an EXP system
