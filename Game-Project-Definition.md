@@ -62,3 +62,32 @@ UNCERTIFIED is a simulation game. Players take control of a chiropractic busines
 * Search for equipment around the area
 * Refill equipment (such as water / batteries)
 * Audience requests / votes
+
+## Scoring:
+### Session:
+
+**`COMFORT RATING`**
+* mini-game increases/decreases this value based on game rating
+* decreases over time if existing request is affecting comfort
+
+**`ADJUSTMENT RATING`**
+* Tracks adjustments and related ratings
+* Number of bad adjustments / total number
+
+**`Patient Review`**
+*Average of `COMFORT RATING` + `ADJUSTMENT RATING`
+
+**Rewards**
+* Bonus followers based on `Patient Review`
+***
+### Real-time:
+
+**`View Rate`**
+* Each follower gives a set / variable amount of `View Rate`
+* Rare Special followers give increased amount of `View Rate` and can be seen populating the screen
+* Rare followers only exist for the duration of the day they followed
+
+**`Influence`**
+* Earning views through `View Rate` adds `Influence`, similar to an EXP system
+* Influence system is saved & used for progression
+* Celebrate every influence level earned
