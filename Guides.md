@@ -184,3 +184,32 @@ _For World Space_
 3. You should now see the context menu filled with your new pose. Clicking the button will change the patient's pose to the newly added pose
 <br>![image](https://github.com/user-attachments/assets/dac69175-ca5d-4c6a-a976-44f9b944dadf)
 <br>![image](https://github.com/user-attachments/assets/d1c3f55d-23ac-4618-9970-e2a0ec981a81)
+
+# UI
+## Popup
+1. Create a new actor extending from `BP_Popup_Base`
+2. Create widget implementing `BPI_Widget_ViewModel` and an input class extending from `B_InputController_Popup_Base`
+<br>![image](https://github.com/user-attachments/assets/a414363f-7ff2-4bbe-8280-49f2e804f980)
+<br>![image](https://github.com/user-attachments/assets/31194d11-9a6f-42a1-b8e2-b6dfcacc29ff)
+
+3. Remember to select an InputMap if you have a custom input class. Defaults to `F` / `ESC` to close popup
+<br>![image](https://github.com/user-attachments/assets/dea9dd87-b3d1-469c-a32b-0cadf2482969)
+
+4. Retrieve `B_PopupManager` from PlayerState then call `CreatePopup` which requires a ViewModel `B_VM_BaseComponent`
+<br>![image](https://github.com/user-attachments/assets/c7075a67-1d3d-4e19-a4c4-c80f5d05a657)
+
+# Inputs
+1. Create and setup an InputMappingContext and InputAction as needed
+<br>![image](https://github.com/user-attachments/assets/368d6feb-4812-4c4a-a1ed-690b0bdf7820)
+
+2. Create an input class extending from `B_InputController_Base` and set your `InputMappingContext` into `InputMaps`
+<br>![image](https://github.com/user-attachments/assets/bad61bcf-82bc-4ec6-9641-9612efcfcf86)
+
+3. Call `AddInputController` and select the controller, class and target the inputs should be fed to
+<br>![image](https://github.com/user-attachments/assets/d351c231-4d16-4337-8b66-15eb1fcbb86a)
+
+4. Override `RegisterTargetForInput` on your `B_InputController_CustomClass`. This comes from the parameter in `AddInputController`
+<br>![image](https://github.com/user-attachments/assets/a59f387a-7bb9-4d27-9c6a-9e1d4913d2c9)
+
+5. Link your `InputAction` event. This must match the the `InputAction` used in `InputMappingContext`
+<br>![image](https://github.com/user-attachments/assets/27fdc818-1de6-4b52-9e9e-6fad739ce5b7)
