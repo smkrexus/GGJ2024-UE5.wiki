@@ -198,6 +198,35 @@ _For World Space_
 4. Retrieve `B_PopupManager` from PlayerState then call `CreatePopup` which requires a ViewModel `B_VM_BaseComponent`
 <br>![image](https://github.com/user-attachments/assets/c7075a67-1d3d-4e19-a4c4-c80f5d05a657)
 
+## Buttons
+1. Create widget extending from `WBP_Button_Base` which has basic controls readily available
+- `WBP_Button_LoadLevel` for changing scenes or quitting game
+- `WBP_Button_URL` to load a URL on click
+<br>![image](https://github.com/user-attachments/assets/1176f52e-d9c7-45c7-923a-8b715a41b21a)
+
+2. Bind `AssignClickDelegate` if using `WBP_Button_Base`
+<br>![image](https://github.com/user-attachments/assets/7ce757fb-72cc-4612-935a-11a0675bcdb3)
+
+## Notification
+1. Create a `Channel` from `B_Notification_Channel_Base` & view model from `B_VM_Notification_Channel`
+- Add related info into Notification Channel
+- `Extension Slot` refers to the slot name in `WBP_Player_MasterUI` through `GetExtensionSlot`
+<br>![image](https://github.com/user-attachments/assets/c8adc82e-a221-46c0-bab3-3b05519e7fba)
+
+2. Create `Message` from `B_NotificationChannelMessage_Base` and widget `WBP_NotificationDynamicMessage`
+- Link them up in `NotificationChannelMessage` object
+- Design your message layout and override `GetUI_Title` `GetUI_Message` or their RichText versions `GetRichUI`
+<br>![image](https://github.com/user-attachments/assets/5c7b8e20-47a6-41ac-b5c5-d029e434830f)
+
+3. Create widget extending from `WBP_NotificationChannel_Base` for layout and `WBP_NotificationChannelMessage_Dynamic`
+- Design your layout with `ListView` and return it in `GetList`
+- Assign `EntryWidgetClass` with `WBP_NotificationChannelMessage_Dynamic`
+<br>![image](https://github.com/user-attachments/assets/b48910f8-0b1e-4eae-9c74-95cdb311b3bc)
+<br>![image](https://github.com/user-attachments/assets/0ce6e434-6e76-4b77-8664-72905890cb1f)
+
+4. Add functionality by overriding `RegisterMessageSlotObject` and `RegisterMessageObject` and cast to message classes
+<br>![image](https://github.com/user-attachments/assets/8c5bedfb-d5e0-4314-9917-445e7df9a5a0)
+
 # Inputs
 1. Create and setup an InputMappingContext and InputAction as needed
 <br>![image](https://github.com/user-attachments/assets/368d6feb-4812-4c4a-a1ed-690b0bdf7820)
