@@ -227,6 +227,12 @@ _For World Space_
 4. Add functionality by overriding `RegisterMessageSlotObject` and `RegisterMessageObject` and cast to message classes
 <br>![image](https://github.com/user-attachments/assets/8c5bedfb-d5e0-4314-9917-445e7df9a5a0)
 
+5. Add your newly created `Channel` into `GS_GameStateCustom` `NotificationChannelManager`
+<br>![image](https://github.com/user-attachments/assets/664fe58b-15ed-4ae6-bb11-a5d8a98e294f)
+
+6. Display your message by calling `AddMessageToChannel` and selecting the intended channel and message display
+![image](https://github.com/user-attachments/assets/b4769b92-625d-4547-95ce-cf8bb4bf2d9f)
+
 # Inputs
 1. Create and setup an InputMappingContext and InputAction as needed
 <br>![image](https://github.com/user-attachments/assets/368d6feb-4812-4c4a-a1ed-690b0bdf7820)
