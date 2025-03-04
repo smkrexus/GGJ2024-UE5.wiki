@@ -230,8 +230,8 @@ _For World Space_
 5. Add your newly created `Channel` into `GS_GameStateCustom` `NotificationChannelManager`
 <br>![image](https://github.com/user-attachments/assets/664fe58b-15ed-4ae6-bb11-a5d8a98e294f)
 
-6. Display your message by calling `AddMessageToChannel` and selecting the intended channel and message display
-![image](https://github.com/user-attachments/assets/b4769b92-625d-4547-95ce-cf8bb4bf2d9f)
+6. Display your message by calling `NotificationChannelManager::AddMessageToChannel` and selecting the intended channel and message display
+<br>![image](https://github.com/user-attachments/assets/3626e98b-40cf-4928-b2bc-c843b9796d56)
 
 # Inputs
 1. Create and setup an InputMappingContext and InputAction as needed
