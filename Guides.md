@@ -188,11 +188,11 @@ _For World Space_
 # UI
 ## Popup
 1. Create a new actor extending from `BP_Popup_Base`
-2. Create widget implementing `BPI_Widget_ViewModel` and an input class extending from `B_InputController_Popup_Base`
+2. Create widget implementing `BPI_Widget_ViewModel` and an input class extending from `B_InputController_Popup_Base`. Fill Widget/Input classes on `BP_Popup_Custom` you just created.
 <br>![image](https://github.com/user-attachments/assets/a414363f-7ff2-4bbe-8280-49f2e804f980)
 <br>![image](https://github.com/user-attachments/assets/31194d11-9a6f-42a1-b8e2-b6dfcacc29ff)
 
-3. Remember to select an InputMap if you have a custom input class. Defaults to `F` / `ESC` to close popup
+3. (Optional) Select an `InputMappingContext` to customise your inputs, else it defaults to `F` / `ESC` to close popup
 <br>![image](https://github.com/user-attachments/assets/dea9dd87-b3d1-469c-a32b-0cadf2482969)
 
 4. Retrieve `B_PopupManager` from PlayerState then call `CreatePopup` which requires a ViewModel `B_VM_BaseComponent`
@@ -213,3 +213,45 @@ _For World Space_
 
 5. Link your `InputAction` event. This must match the the `InputAction` used in `InputMappingContext`
 <br>![image](https://github.com/user-attachments/assets/27fdc818-1de6-4b52-9e9e-6fad739ce5b7)
+
+# Scoring & Rewards
+## Scores
+1. Create a UObject extending from `B_SessionScore_Base` and customise your score details
+- `Descriptor`: Tag used to retrieve score info
+- `Reward Definitions`: Conditions to distribute rewards
+- Override `GetScoreName`(FText& OutText) and `GetScoreFormat`(FText& OutScoreFormat, FText& OutRewardFormat) as needed
+<br>![image](https://github.com/user-attachments/assets/de297c63-24ee-4ed0-8ca8-c8f68371e215)
+
+2. Use `CreateScore` macro. Ensure your component/actor implements `BPI_SessionScore_Interface`
+- Call `SetScores` in `CompileScores` interface implementation
+- `GetScores` interface implementation should return all scores created from `CreateScore`
+<br>![image](https://github.com/user-attachments/assets/d6a798b9-9168-4cc1-89ce-31bb75c6273e)
+<br>![image](https://github.com/user-attachments/assets/c654ec28-b637-4e9c-b619-a6ca7812dffa)
+
+3. Call `CompileReward` then `DistributeReward` in order to give rewards to the player. See example from `B_PatientSessionManager`
+<br>![image](https://github.com/user-attachments/assets/0192db0d-fc4c-4b48-aff8-d56d97363d3c)
+<br>![image](https://github.com/user-attachments/assets/b403818e-f4e6-4705-a693-5544d8baa3e0)
+
+## Reward Items
+Create a new reward item using a `DataAsset` extending from `PDA_RewardItem`
+- `Display Image`: Image used in reward cards
+- `Display Name`: Text used in rewards
+- `Decorator Name`: RichText row name used in `DT_RichImage_Rewards`
+- `Distribution Class`: How this reward item is given to the player `B_RewardDistributionMethod_Base`
+<br>![image](https://github.com/user-attachments/assets/29290eb2-4fdd-4c3c-bc80-f02066325884)
+<br>![image](https://github.com/user-attachments/assets/45b83108-9096-435c-b986-09ee90aae3a9)
+
+## Reward Distribution
+This defines the set up of rewards given based on grades. The grades are defined using the validator class
+Create a new reward distribution `DataAsset` extending from `PDA_RewardDistribution`
+- `Validator Class`: How the grade is defined and displayed `B_RewardValidator_Base`
+- `Reward`: `RewardItem` awarded with related amounts per grade
+- `RewardFixed`: `RewardItem` awarded by default
+- `Validate Fixed Reward`: `RewardItem` awarded only if valid grade
+<br>![image](https://github.com/user-attachments/assets/4ad1615c-e6b5-44c8-a98f-dbf687324a5f)
+
+## Reward Validator
+1. Create or use an existing validator extending from `B_RewardValidator_Base`
+2. Override `ModifyRewardGrade` and `GetRewardDisplayCondition` to set grade and display respectively
+<br>![image](https://github.com/user-attachments/assets/6fdd738c-16c9-4fe1-9ab5-a2e23b19053e)
+<br>![image](https://github.com/user-attachments/assets/ec6f2b7f-b066-4a92-a397-19aafe4f8f73)
