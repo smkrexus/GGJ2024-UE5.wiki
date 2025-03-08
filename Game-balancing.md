@@ -22,9 +22,9 @@ Edit values in `B_MiniGameStateComponent_BoneTwister`
 ![image](https://github.com/user-attachments/assets/aa534373-8f0e-4504-957f-5e3e25e0c7a0)
 
 ### Patient Session
-Session End Reminder [#109] https://github.com/smkrexus/GGJ2024-UE5/issues/109
-![image](https://github.com/user-attachments/assets/67e30f66-9599-4e1a-b5e2-f56a1346cbe6)
-Edit B_PatientSessionManager -> ClassDefaults -> ReminderInterval (15s default)
+Session End Reminder [#109](https://github.com/smkrexus/GGJ2024-UE5/issues/109)
+<br>![image](https://github.com/user-attachments/assets/67e30f66-9599-4e1a-b5e2-f56a1346cbe6)
+<br>`B_PatientSessionManager`->`ClassDefaults`->`ReminderInterval` (15s default)
 
 ## Art
 > [!NOTE]
