@@ -46,7 +46,7 @@ UNCERTIFIED is a simulation game. Players take control of a chiropractic busines
 
 ### 2. Start Session
 * Improve patient comfort by crack joints of identified pain points or optional requests
-* Max 3 min or when all pain points completed
+* All pain points must be completed for session to be complete
 * Rewards given based on comfort, review score and completion time
 
 ### 3. Reset chiropractor table
