@@ -36,9 +36,9 @@ UNCERTIFIED is a simulation game. Players take control of a chiropractic busines
 ## Game Loop
 ### Choose scenario
 * Each scenario comes with own challenges and rewards
-* Each scenario is "one day's worth of job"
+* Spans over multiple days, each day lasting 15 minutes with ability to end day early
+* Progression & summary is shown at end of each day until scenario end
 * There may be one or more patients in each scenario
-* Each day is 15 minutes, player can end day early
 ***
 ### 1. Invite & Examine patient
 * Patient(s) may be seated around the scenario, interact to choose table
@@ -82,7 +82,14 @@ UNCERTIFIED is a simulation game. Players take control of a chiropractic busines
 * Each `Follower` gives a set / variable amount of `View Rate`
 * Followers can be seen populating the screen
 
+### Scenario
+Each `scenario` has its own specified objectives (up to 3), with a score maximum of 3 stars
+* Each star grants 1 `Influence Point` and is awarded under these conditions
+* Complete all days in the scenario awards 1 star
+* Complete all objectives awards 1 star
+* Complete all objectives at max grade awards 1 star
+
 **`Influence`**
-* Earning views through `View Rate` adds `Influence`, similar to an EXP system
+* Each influence level defines `Influence Points` needed to reach next level
 * Influence system is saved & used for progression
 * Celebrate every influence level earned
