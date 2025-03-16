@@ -84,6 +84,8 @@ UNCERTIFIED is a simulation game. Players take control of a chiropractic busines
 
 ### Scenario
 Each `scenario` has its own specified objectives (up to 3), with a score maximum of 3 stars
+
+<sub>[What is scenario?](https://github.com/smkrexus/GGJ2024-UE5/wiki/Game-Project-Definition/#choose-scenario)</sub>
 * Each star grants 1 `Influence Point` and is awarded under these conditions
 * Complete all days in the scenario awards 1 star
 * Complete all objectives awards 1 star
