@@ -290,3 +290,11 @@ Create a new reward distribution `DataAsset` extending from `PDA_RewardDistribut
 2. Override `ModifyRewardGrade` and `GetRewardDisplayCondition` to set grade and display respectively
 <br>![image](https://github.com/user-attachments/assets/6fdd738c-16c9-4fe1-9ab5-a2e23b19053e)
 <br>![image](https://github.com/user-attachments/assets/ec6f2b7f-b066-4a92-a397-19aafe4f8f73)
+
+# Scenario
+## Defining Scenarios and objectives
+`DT_ScenarioDefinition` each row relates to a scenario, selectable in the main menu
+- `Definition` defines the mission name and days
+- `World` defines the level used for this scenario
+- `Missions` defines objectives for this scenario, passing each objective awards the player with 1 `Influence Point`
+<br> ![image](https://github.com/user-attachments/assets/5713479e-d050-4bc3-a538-cbc0399ee1d0)
