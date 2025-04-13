@@ -1,23 +1,23 @@
 Serves as a compilation of key information to setup data in Unreal
 # Interaction
 ## Component & Collision Setup
-1. Create a box component (or any primitive component with collision settings)
-2. Set to Custom_InteractionArea
+Update collision settings on `Meshes` or `Collision`  components with `Custom_InteractionArea` collision preset
 <br>![image](https://github.com/user-attachments/assets/685ccd42-a050-4117-b06a-2305f2e42c12)
 
-3. Add unique component tag beginning with Interact.[Description]. Required for line trace to search for the exact InteractComponent
+Add unique component tag `Interact.[Description]`
 <br>![image](https://github.com/user-attachments/assets/b74c3ce5-c7e8-4383-981f-681b3325e9d8)
 
 ## Blueprint Setup
-1. Add InteractAreaComponent to your actor BP
-2. Use function "AssignArea" of InteractAreaComponent and link your collision
+Add `InteractAreaComponent` to your actor. Call `InteractAreaComponent::AssignArea` to link collision
+- Listen for Interact Events `OnInteracted` `OnDetected` as needed
 <br>![image](https://github.com/user-attachments/assets/a7781660-8464-47a0-bea1-be8c4daf3219)
+<br>![image](https://github.com/user-attachments/assets/96d17ac5-50ee-4b08-9bd8-4751c6e5dd9a)
 
 ## Data Setup
-1. New data asset extending from InteractableInfoData. Use this asset in InteractAreaComponent
-<br>![image](https://github.com/user-attachments/assets/b9717c42-0c55-4164-bc34-a45c1234a8d0)
+Create data asset from `InteractableInfoData` to reference in `InteractAreaComponent`
+<br>![image](https://github.com/user-attachments/assets/2e02c44e-38fc-4a28-929a-cd7df8cdbfbd)
 
-2. Fill in your interaction info
+Fill in your interaction info
 <br>![image](https://github.com/user-attachments/assets/9af35f5e-9d24-4a5e-8176-c8417fca375a)
 
 # Emotes
