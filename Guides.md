@@ -358,3 +358,22 @@ Implement `Update` through `BPI_Observer`
 - `OnConditionUpdated` is dispatched for any listening UI element
 - Call `Completed` when your target is reached
 <br>![image](https://github.com/user-attachments/assets/58a418ed-67d8-4173-99db-a8d34bf1ae66)
+
+# Prompt
+`/Game/Blueprints/Core/Notification/Prompt`
+## Prompt Target
+Attach `B_PromptTarget` to your actor and fill settings for Input and ViewModel
+<br>![image](https://github.com/user-attachments/assets/8e919d00-4a3b-4b12-abab-25ffef6ba2ce)
+
+## Prompt Input Shortcut
+Add and Implement `BPI_InputShortcutAction` onto your actor
+- Create child extending from `B_InputController_Prompt_Base` and override `InputMaps` accordingly
+<br>![image](https://github.com/user-attachments/assets/9de730a3-4b65-4d56-ab99-02a0c9321472)
+<br>![image](https://github.com/user-attachments/assets/6e36123c-51bb-4281-8b68-3134d93aa984)
+
+## Prompt View Model
+Set default widget you intend to display in `B_VM_PromptHandler`
+- Ensure your `SlotName` matches an existing slot on `WBP_Player_MasterUI`
+- Extend your widget from `WBP_Prompt_Base` and override `GetAnimation` / `GetRichUI functions`
+<br>![image](https://github.com/user-attachments/assets/3196bae5-790c-4eaf-ad1b-f7de720de1be)
+<br>![image](https://github.com/user-attachments/assets/c68af1a5-e5cf-408a-82e9-5886074e0471)
