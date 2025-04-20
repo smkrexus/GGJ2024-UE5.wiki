@@ -198,6 +198,14 @@ _For World Space_
 4. Retrieve `B_PopupManager` from PlayerState then call `CreatePopup` which requires a ViewModel `B_VM_BaseComponent`
 <br>![image](https://github.com/user-attachments/assets/c7075a67-1d3d-4e19-a4c4-c80f5d05a657)
 
+### Patient Review
+Each word bank in `/Game/Blueprints/Patient/Session/5_Summary` corresponds to a review rating
+<br>![image](https://github.com/user-attachments/assets/ea494d4a-f707-4539-8335-13c341c0cae1)
+
+Populate the text fields accordingly to be displayed on the `Review Form` after each patient session
+<br>![image](https://github.com/user-attachments/assets/60deddc1-b684-424a-a76a-bda9241ffe68)
+<br>![image](https://github.com/user-attachments/assets/274e61e2-cb9c-414f-a86c-c74cd5731d02)
+
 ## Buttons
 1. Create widget extending from `WBP_Button_Base` which has basic controls readily available
 - `WBP_Button_LoadLevel` for changing scenes or quitting game
@@ -252,20 +260,18 @@ _For World Space_
 # Scoring & Rewards
 ## Scores
 1. Create a UObject extending from `B_SessionScore_Base` and customise your score details
-- `Descriptor`: Tag used to retrieve score info
-- `Reward Definitions`: Conditions to distribute rewards
+- `Descriptor`: Tag used to retrieve score info (Optional)
 - Override `GetScoreName`(FText& OutText) and `GetScoreFormat`(FText& OutScoreFormat, FText& OutRewardFormat) as needed
-<br>![image](https://github.com/user-attachments/assets/de297c63-24ee-4ed0-8ca8-c8f68371e215)
+<br>![image](https://github.com/user-attachments/assets/241f2f2d-7ecb-4225-976d-b8dc8cc262e3)
 
 2. Use `CreateScore` macro. Ensure your component/actor implements `BPI_SessionScore_Interface`
-- Call `SetScores` in `CompileScores` interface implementation
 - `GetScores` interface implementation should return all scores created from `CreateScore`
 <br>![image](https://github.com/user-attachments/assets/d6a798b9-9168-4cc1-89ce-31bb75c6273e)
-<br>![image](https://github.com/user-attachments/assets/c654ec28-b637-4e9c-b619-a6ca7812dffa)
+![image](https://github.com/user-attachments/assets/f96f4f09-561a-419c-a783-2fa111781910)
 
-3. Call `CompileReward` then `DistributeReward` in order to give rewards to the player. See example from `B_PatientSessionManager`
-<br>![image](https://github.com/user-attachments/assets/0192db0d-fc4c-4b48-aff8-d56d97363d3c)
-<br>![image](https://github.com/user-attachments/assets/b403818e-f4e6-4705-a693-5544d8baa3e0)
+3. Call `CompileScores` then `DistributeMethod` to give rewards to the player. See example from `B_Objective_Patient`
+<br>![image](https://github.com/user-attachments/assets/228794da-d99c-4482-b504-dc3e6dc62812)
+![image](https://github.com/user-attachments/assets/07ccf1fe-d9eb-4ed4-a28c-d1e913e432fd)
 
 ## Reward Items
 Create a new reward item using a `DataAsset` extending from `PDA_RewardItem`
@@ -275,21 +281,6 @@ Create a new reward item using a `DataAsset` extending from `PDA_RewardItem`
 - `Distribution Class`: How this reward item is given to the player `B_RewardDistributionMethod_Base`
 <br>![image](https://github.com/user-attachments/assets/29290eb2-4fdd-4c3c-bc80-f02066325884)
 <br>![image](https://github.com/user-attachments/assets/45b83108-9096-435c-b986-09ee90aae3a9)
-
-## Reward Distribution
-This defines the set up of rewards given based on grades. The grades are defined using the validator class
-Create a new reward distribution `DataAsset` extending from `PDA_RewardDistribution`
-- `Validator Class`: How the grade is defined and displayed `B_RewardValidator_Base`
-- `Reward`: `RewardItem` awarded with related amounts per grade
-- `RewardFixed`: `RewardItem` awarded by default
-- `Validate Fixed Reward`: `RewardItem` awarded only if valid grade
-<br>![image](https://github.com/user-attachments/assets/4ad1615c-e6b5-44c8-a98f-dbf687324a5f)
-
-## Reward Validator
-1. Create or use an existing validator extending from `B_RewardValidator_Base`
-2. Override `ModifyRewardGrade` and `GetRewardDisplayCondition` to set grade and display respectively
-<br>![image](https://github.com/user-attachments/assets/6fdd738c-16c9-4fe1-9ab5-a2e23b19053e)
-<br>![image](https://github.com/user-attachments/assets/ec6f2b7f-b066-4a92-a397-19aafe4f8f73)
 
 # Scenario
 ## Defining Scenarios and objectives
