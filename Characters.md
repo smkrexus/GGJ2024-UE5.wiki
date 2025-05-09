@@ -1,7 +1,7 @@
 # Setup
 ## Blender / 3D Program
 Ensure model fits closely with UE default humanoid rig. We will work closely with humanoid rig as much as possible
-* Use this workflow to import into blender / transfer weights https://youtu.be/PFaqjwpGxOc?si=5oiSxwp6WFloW4Rz
+* Use this [workflow](https://youtu.be/PFaqjwpGxOc?si=5oiSxwp6WFloW4Rz) to import into blender / transfer weights 
 * Remove existing rig `Alt+P` then bind UE rig `Ctrl+P`
 <br>![image](https://github.com/user-attachments/assets/4b7969c4-887a-49d7-91ba-4621f6bbeca8)
 
@@ -11,6 +11,7 @@ Ensure model fits closely with UE default humanoid rig. We will work closely wit
 ## Unreal
 Import rig with .fbx export with `RECOMMENDED PRESET` for physics asset
 * Using pre-made physics asset will have most of the required setup such as constraints, jiggle physics defined
+* Refer to [Animation Simulation investigations](https://github.com/smkrexus/GGJ2024-UE5/issues/138#issuecomment-2864920738)
 <br>![image](https://github.com/user-attachments/assets/8ced2b33-986f-4dc3-9a49-82206d7b6e1b)
 ![image](https://github.com/user-attachments/assets/dc462ab8-c78c-4e0a-b6cc-3c8036e60f4b)
 
