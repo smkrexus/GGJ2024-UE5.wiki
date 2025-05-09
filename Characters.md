@@ -9,26 +9,38 @@ Ensure model fits closely with UE default humanoid rig. We will work closely wit
 <br>![image](https://github.com/user-attachments/assets/6ae38f19-8e50-471a-8439-fe307ceb9423)
 
 ## Unreal
-Import rig
-Reassign to Humanoid Skeleton
+Import rig with .fbx export with `RECOMMENDED PRESET` for physics asset
+* Using pre-made physics asset will have most of the required setup such as constraints, jiggle physics defined
+<br>![image](https://github.com/user-attachments/assets/8ced2b33-986f-4dc3-9a49-82206d7b6e1b)
+![image](https://github.com/user-attachments/assets/dc462ab8-c78c-4e0a-b6cc-3c8036e60f4b)
 
-Reassign or Update physics asset
-
-Ensure all bones have physics constraints
-* Add bodies with sphere / capsule
+### Physics Asset Setup - Unique Characters
+Ensure all bones have physics constraints, add if missing
 * Update physics constraints while holding `Alt`, this properly sets the constraint transforms
-* Avoid using big numbers, the constraint should be generally small 15 - 30 degrees
-* Avoid rotation on all axis
+* Ensure angular limits are properly defined and should be limited to maximum 2 axis
+<br>![image](https://github.com/user-attachments/assets/720f72ab-01c1-4aab-91ff-d695d3143886)
 
-Ensure all new bones are placed in exclude list (BP Anim)
+### Animations Setup - All Characters
+Retarget your animations
+<br>![image](https://github.com/user-attachments/assets/e1410906-d57a-45b9-99bd-fabe82fe5992)
+<br>![image](https://github.com/user-attachments/assets/eb50ec77-89cd-4b48-acbd-6916e010ce15)
 
-Update your BP Anim with skeleton if it has not already been done
+Add pose data for animations and gameplay
+<br>![image](https://github.com/user-attachments/assets/37c65231-ce4a-481e-a63d-70665927c557)
 
-Duplicate then Retarget your animations (assign skeleton)
+Setup proxy tables and animation choosers for finisher animations `PT_Finisher_Female` `CT_Finisher_Female`
+Set your finisher tag in `DA_Finisher_Relief_Generic`
+<br>![image](https://github.com/user-attachments/assets/6c22b144-aaa9-40b7-985e-68a5fa0417c1)
 
-Add pose data then link to new animations
+### Data Setup - All Characters
+Ensure all non-gameplay bones are placed in exclude list `BPA_Patient`
+<br>![image](https://github.com/user-attachments/assets/86d60795-b347-4c14-9136-d376eac01ca0)
 
-Link pose data in `BP_Patient`
+Link pose data `PatientPoseManager` & proxy table in `BP_Patient`
+<br>![image](https://github.com/user-attachments/assets/6fc57d45-527d-4c02-95bb-f70126529927)
+
+Set your new skeletal mesh in `BP_Patient`
+<br>![image](https://github.com/user-attachments/assets/e8d82146-6daf-456a-96e4-68188a8c7c68)
 
 # Types
 * Placeholder (orange dude)
