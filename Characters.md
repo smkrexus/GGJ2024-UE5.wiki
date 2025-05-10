@@ -15,14 +15,19 @@ Import rig with .fbx export with `RECOMMENDED PRESET` for physics asset
 <br>![image](https://github.com/user-attachments/assets/8ced2b33-986f-4dc3-9a49-82206d7b6e1b)
 ![image](https://github.com/user-attachments/assets/dc462ab8-c78c-4e0a-b6cc-3c8036e60f4b)
 
-### Physics Asset Setup - Unique Characters
+### Physics Asset Setup
 Ensure all bones have physics constraints, add if missing
 * Update physics constraints while holding `Alt`, this properly sets the constraint transforms
 * Ensure angular limits are properly defined and should be limited to maximum 2 axis
 <br>![image](https://github.com/user-attachments/assets/720f72ab-01c1-4aab-91ff-d695d3143886)
 
-### Animations Setup - All Characters
-Retarget your animations
+### Animations Setup
+Unique skeletons must create and reassign the following assets
+`BPA_Patient_(Type)`:`BP_Patient`,
+`BPA_Finisher_(Type)`:`BP_Camera_Target`
+<br>![image](https://github.com/user-attachments/assets/5b288a59-0527-4bd8-9b34-01dd2faf762b)
+
+Retarget your animations with `RetargetManager`
 <br>![image](https://github.com/user-attachments/assets/e1410906-d57a-45b9-99bd-fabe82fe5992)
 <br>![image](https://github.com/user-attachments/assets/eb50ec77-89cd-4b48-acbd-6916e010ce15)
 
@@ -33,8 +38,8 @@ Setup proxy tables and animation choosers for finisher animations `PT_Finisher_F
 Set your finisher tag in `DA_Finisher_Relief_Generic`
 <br>![image](https://github.com/user-attachments/assets/6c22b144-aaa9-40b7-985e-68a5fa0417c1)
 
-### Data Setup - All Characters
-Ensure all non-gameplay bones are placed in exclude list `BPA_Patient`
+### Data Setup
+Ensure all non-gameplay bones are placed in exclude list `PatientJointManager`
 <br>![image](https://github.com/user-attachments/assets/86d60795-b347-4c14-9136-d376eac01ca0)
 
 Link pose data `PatientPoseManager` & proxy table in `BP_Patient`
