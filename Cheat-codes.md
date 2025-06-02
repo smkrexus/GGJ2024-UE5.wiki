@@ -11,7 +11,7 @@
 | DEV_LockMiniGameRating  | 0/1/2 | Bad/Good/Excellent  |  Lock mini game rating when it ends based on given input |
 | DEV_UnlockMiniGameRating  |  |  | Disables LockMiniGameRating cheat  |
 | DEV_SetTimeScale | 0 - 10 | Time speed factor | Change time scaling for custom components, does not change world time scale |
-| uct_ToggleTrailerMode |  | Enable / Disable | Toggles controls for trailer such as sequences / hide UI |
+| uct_SetTrailerMode | 0/1  | Enable / Disable `Input H` | Hides UI & FPS elements  |
 
 
 ## Adding Cheats
