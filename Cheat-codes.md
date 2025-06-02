@@ -11,9 +11,11 @@
 | DEV_LockMiniGameRating  | 0/1/2 | Bad/Good/Excellent  |  Lock mini game rating when it ends based on given input |
 | DEV_UnlockMiniGameRating  |  |  | Disables LockMiniGameRating cheat  |
 | DEV_SetTimeScale | 0 - 10 | Time speed factor | Change time scaling for custom components, does not change world time scale |
+| uct_ToggleTrailerMode |  | Enable / Disable | Toggles controls for trailer such as sequences / hide UI |
 
 
 ## Adding Cheats
+NOTE: WILL BE CONVERTING TO CHEAT MANAGER ENTIRELY
 1. Create an exec function. This function must be in GameMode, not in a component in GameMode / seperate actor
 <br>![image](https://github.com/user-attachments/assets/88350bce-a6b5-4b27-b15d-28afcd17339c)
 
