@@ -12,6 +12,9 @@
 | DEV_UnlockMiniGameRating  |  |  | Disables LockMiniGameRating cheat  |
 | DEV_SetTimeScale | 0 - 10 | Time speed factor | Change time scaling for custom components, does not change world time scale |
 | uct_SetTrailerMode | 0/1  | Enable / Disable `Input H` | Hides UI & FPS elements  |
+| cheats:GameEvents | ScenarioEventTag, CommandName | Starts/Clears event | Info shown in GameEvents |
+| cheats:GameEvents:Level | ScenarioEventTag, 0-5 | Sets intensity of event | Info shown in GameEvents |
+| cheats:GameEvents:New | ScenarioEventTag | Adds a new event at lowest intensity | Info shown in GameEvents |
 
 
 ## Adding Cheats
@@ -25,3 +28,7 @@ NOTE: WILL BE CONVERTING TO CHEAT MANAGER ENTIRELY
 3. Verify cheat using IsCheatEnabled through BPI_CheatInterface on GameMode
 <br>![image](https://github.com/user-attachments/assets/9cab83f0-4c9b-455c-8e6b-576928d9cfd9)
 
+### INFO - GAME EVENTS
+|Name|Tag|Commands|Intensity Range|
+|---|---|---|---|
+|Latency|Scenario.GameEvents.Latency|start|1-2|
