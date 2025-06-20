@@ -12,9 +12,9 @@
 | DEV_UnlockMiniGameRating  |  |  | Disables LockMiniGameRating cheat  |
 | DEV_SetTimeScale | 0 - 10 | Time speed factor | Change time scaling for custom components, does not change world time scale |
 | uct_SetTrailerMode | 0/1  | Enable / Disable `Input H` | Hides UI & FPS elements  |
-| cheats:GameEvents | ScenarioEventTag, CommandName | Starts/Clears event | Info shown in GameEvents |
-| cheats:GameEvents:Level | ScenarioEventTag, 0-5 | Sets intensity of event | Info shown in GameEvents |
-| cheats:GameEvents:New | ScenarioEventTag | Adds a new event at lowest intensity | Info shown in GameEvents |
+| cheats:GameEvents | ScenarioEventTag, CommandName | Starts/Clears event | Refer to [Info-GameEvents](https://github.com/smkrexus/GGJ2024-UE5/wiki/Cheat-codes#info---game-events) |
+| cheats:GameEvents:Level | ScenarioEventTag, 0-5 | Sets intensity of event | Refer to [Info-GameEvents](https://github.com/smkrexus/GGJ2024-UE5/wiki/Cheat-codes#info---game-events) |
+| cheats:GameEvents:New | ScenarioEventTag | Adds a new event at lowest intensity | Refer to [Info-GameEvents](https://github.com/smkrexus/GGJ2024-UE5/wiki/Cheat-codes#info---game-events) |
 
 
 ## Adding Cheats
