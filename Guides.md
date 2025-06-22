@@ -373,19 +373,12 @@ Set default widget you intend to display in `B_VM_PromptHandler`
 Ensure `StandardModifiers` plugin is enabled and imported into project
 <br>![image](https://github.com/user-attachments/assets/8d39cb53-4e3f-4360-9bcb-feecda2ac20d)
 
-Define which `B_Stat` to be modified and `GameplayTags` apply conditions
+Define which `B_Stat` to be modified and `GameplayTags` apply conditions and outcomes
 - Create a new `DataAsset` from `PDA_StandardModifier`
 <br>![image](https://github.com/user-attachments/assets/effe426c-9df6-4966-8f3a-78dab3d90b71)
-
-Define modification settings
-- Multiple settings per stat that can simulate severity of modification (optional)
-- Input a numerical value and select operation for `Add` `Multiply` `Replace` 
 <br>![image](https://github.com/user-attachments/assets/2423a4ad-8629-411d-9f68-3e5e6cba03d4)
 
 ## Applying Modifiers
-Store your modifiers as a single variable or array on designated component / actor
-<br>![image](https://github.com/user-attachments/assets/aa36ad4e-3a6a-4c61-b90c-7fa79f13db41)
-
 Ensure variables are constructed using `B_Stat` to interface with modifiers
 <br>![image](https://github.com/user-attachments/assets/2d284bb8-75e4-4f86-a6e0-36f24bdbc876)
 
