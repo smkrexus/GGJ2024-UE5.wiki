@@ -26,6 +26,10 @@ Session End Reminder [#109](https://github.com/smkrexus/GGJ2024-UE5/issues/109)
 <br>![image](https://github.com/user-attachments/assets/67e30f66-9599-4e1a-b5e2-f56a1346cbe6)
 <br>`B_PatientSessionManager`->`ClassDefaults`->`ReminderInterval` (15s default)
 
+### Time of Day Settings
+Find `GameTimeOfDay` in `GS_GameStateCustom` to define the day's duration / hours
+<br>![image](https://github.com/user-attachments/assets/c93c65b9-8e31-4329-b50a-adbbfedc1811)
+
 ## Art
 > [!NOTE]
 > Use ctrl + P to quickly search blueprints
