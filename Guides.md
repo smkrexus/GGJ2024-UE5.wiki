@@ -432,3 +432,20 @@ Create `GameplayEffectFeedbackWrapper` to contain the feedbacks per GameplayEffe
 > [!TIP]
 > Define your `AttributeEvents` and bind to them to determine what happens when attributes are updated
 > <br>![image](https://github.com/user-attachments/assets/0eef9c9e-7c27-431b-91f4-ea71cb7b3aa2)
+
+# Guide Alerts
+A list of alerts to use within above documentation
+> [!NOTE]  
+> Highlights information that users should take into account, even when skimming.
+
+> [!TIP]
+> Optional information to help a user be more successful.
+
+> [!IMPORTANT]  
+> Crucial information necessary for users to succeed.
+
+> [!WARNING]  
+> Critical content demanding immediate user attention due to potential risks.
+
+> [!CAUTION]
+> Negative potential consequences of an action.
