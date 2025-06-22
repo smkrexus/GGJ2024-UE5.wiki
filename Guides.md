@@ -387,3 +387,21 @@ Validate modifiers using `ShouldModifyValue` then call `ModifyValue`. Example us
 <br>![image](https://github.com/user-attachments/assets/0baba247-9142-4a5e-8090-62f3c3672402)
 <br>![image](https://github.com/user-attachments/assets/05028403-673a-43f3-910d-4f11e9743e96)
 ![image](https://github.com/user-attachments/assets/b4ab1e2c-e8ce-4543-899c-5542f2d5c2e1)
+
+# Mini Games
+## Standard Games `MiniGame_Base`
+Add `MiniGameStarter` and call `StartWithJoint`. Game selected is defined by `DT_MiniGame_PatientMap`
+<br>![image](https://github.com/user-attachments/assets/6795fc44-2557-4213-a805-15280c6fa27d)
+
+Assign Game based on joint name in `DT_MiniGame_PatientMap`
+<br>![image](https://github.com/user-attachments/assets/09e7890e-dc47-43e1-80b0-a744d1a6c9bc)
+
+Customise controls, widgets and additional feedback eg. [Emotes](https://github.com/smkrexus/GGJ2024-UE5/wiki/Guides/_edit#ui-widget-pack), `Finishers` in `FinisherHandlerComponent`
+<br>![image](https://github.com/user-attachments/assets/36faf13e-6110-4c69-be10-16d2e8548dfa)
+
+## Simple Games `MiniGameSimple_Base`
+Add `MiniGameSimpleStarter` and call `CreateGame`. Game selected is defined by index
+<br>![image](https://github.com/user-attachments/assets/05bd378d-51b2-47a8-9674-3531f98e3ca1)
+
+Set your `InputController` and `ViewModel` for controls and screen widgets
+<br>![image](https://github.com/user-attachments/assets/ddac5c36-7205-420c-b8cd-260d7631c979)
