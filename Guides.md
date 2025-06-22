@@ -446,8 +446,11 @@ Define possible events for each [Scenario](https://github.com/smkrexus/GGJ2024-U
 Call `BeginEvent`/`ClearEvent` to start / stop event
 <br>![image](https://github.com/user-attachments/assets/0cec4dbb-7fb2-47c8-9929-ebf7a3aea5ea)
 
+Define `GameEventAttributes` in `GameStateCustom` that can be modified by various sources. Extends from `StatComponent`
+<br>![image](https://github.com/user-attachments/assets/58ae8f70-cb16-42f0-9c9f-6754cbe6231b)
+
 > [!TIP]
-> `GameEvents` can modify GameEventAttribute `StatComponent` which can be used to trigger event changes
+> `GameEvents` can modify `GameEventAttribute` which can be used to trigger event changes
 <br>![image](https://github.com/user-attachments/assets/a9333f2b-f581-4b92-b212-d7bd0b3baf5a)
 
 Actors can attach `Reporter_GameEvents` and define event filter tags. Add Event -> `OnEventStart` / `OnEventEnd`
