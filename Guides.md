@@ -454,6 +454,13 @@ Actors can attach `Reporter_GameEvents` and define event filter tags. Add Event 
 <br>![image](https://github.com/user-attachments/assets/920d78cf-a77f-40ed-8f2a-ddd787e7ee86)
 <br>![image](https://github.com/user-attachments/assets/6fd654ca-b925-46fd-87dd-f357de654784)
 
+# Time of Day
+Actors can attach `TimeOfDayReporter`. Add Event -> `OnReportTimeOfDay` / `OnPushReminder`
+<br>![image](https://github.com/user-attachments/assets/734bdf58-e6f3-4d09-ae34-61e2982384ed)
+> [!TIP]
+> Call SetReminder on `TimeOfDayReporter` to define when `OnPushReminder` fires
+<br>![image](https://github.com/user-attachments/assets/21a94ed5-ea3f-4867-ac50-a884940788d9)
+
 # Guide Alerts
 A list of alerts to use within above documentation
 > [!NOTE]  
