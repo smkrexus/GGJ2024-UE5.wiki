@@ -368,3 +368,32 @@ Set default widget you intend to display in `B_VM_PromptHandler`
 - Extend your widget from `WBP_Prompt_Base` and override `GetAnimation` / `GetRichUI functions`
 <br>![image](https://github.com/user-attachments/assets/3196bae5-790c-4eaf-ad1b-f7de720de1be)
 <br>![image](https://github.com/user-attachments/assets/c68af1a5-e5cf-408a-82e9-5886074e0471)
+
+# Stat Modifiers
+Ensure `StandardModifiers` plugin is enabled and imported into project
+<br>![image](https://github.com/user-attachments/assets/8d39cb53-4e3f-4360-9bcb-feecda2ac20d)
+
+Define which `B_Stat` to be modified and `GameplayTags` apply conditions
+- Create a new `DataAsset` from `PDA_StandardModifier`
+<br>![image](https://github.com/user-attachments/assets/effe426c-9df6-4966-8f3a-78dab3d90b71)
+
+Define modification settings
+- Multiple settings per stat that can simulate severity of modification (optional)
+- Input a numerical value and select operation for `Add` `Multiply` `Replace` 
+<br>![image](https://github.com/user-attachments/assets/2423a4ad-8629-411d-9f68-3e5e6cba03d4)
+
+## Applying Modifiers
+Store your modifiers as a single variable or array on designated component / actor
+<br>![image](https://github.com/user-attachments/assets/aa36ad4e-3a6a-4c61-b90c-7fa79f13db41)
+
+Ensure variables are constructed using `B_Stat` to interface with modifiers
+<br>![image](https://github.com/user-attachments/assets/2d284bb8-75e4-4f86-a6e0-36f24bdbc876)
+
+Validate if modifiers should be applied using `ShouldModifyValue` and `AffectedStat`
+<br>![image](https://github.com/user-attachments/assets/a53094ba-8977-467b-9d25-ad30cb92bb5d)
+
+Call `ModifyValue` and define which modifier index to use. This example uses `Event` severity as its index
+<br>![image](https://github.com/user-attachments/assets/7e2b03c8-54af-4629-9205-30c1916fcda3)
+
+Push your values into `B_Stat` using `Change`
+<br>![image](https://github.com/user-attachments/assets/b4ab1e2c-e8ce-4543-899c-5542f2d5c2e1)
