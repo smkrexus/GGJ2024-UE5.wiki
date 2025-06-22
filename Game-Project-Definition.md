@@ -39,6 +39,8 @@ UNCERTIFIED is a simulation game. Players take control of a chiropractic busines
 * Spans over multiple days, each day lasting 15 minutes with ability to end day early
 * Progression & summary is shown at end of each day until scenario end
 * There may be one or more patients in each scenario
+* You are just a streamer going into random clinics/homes to give chiropractic adjustment. You try to not get caught else be thrown out
+
 ***
 ### 1. Invite & Examine patient
 * Patient(s) may be seated around the scenario, interact to choose table
