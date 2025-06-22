@@ -433,6 +433,27 @@ Create `GameplayEffectFeedbackWrapper` to contain the feedbacks per GameplayEffe
 > Define your `AttributeEvents` and bind to them to determine what happens when attributes are updated
 > <br>![image](https://github.com/user-attachments/assets/0eef9c9e-7c27-431b-91f4-ea71cb7b3aa2)
 
+# Game Events
+Create a `GameEvent` extending from `ScenarioEvent_Base` and set a unique `EventTag`
+- Override `Initialize` function
+- Use `OnEventBegin` / `OnEventClear` / `OnEventAvailable` to script the event behaviours
+<br>![image](https://github.com/user-attachments/assets/6fa123a3-1bbb-4307-b0e9-6eba3a1b9eaa)
+![image](https://github.com/user-attachments/assets/7ded74af-9436-4365-915f-dad0b5b9fbca)
+
+Define possible events for each [Scenario](https://github.com/smkrexus/GGJ2024-UE5/wiki/Guides/_edit#defining-scenarios-and-objectives) using `DA_ScenarioDefinition`
+<br>![image](https://github.com/user-attachments/assets/60f61125-2f2e-43ff-b5bb-3d21f740a8b5)
+
+Call `BeginEvent`/`ClearEvent` to start / stop event
+<br>![image](https://github.com/user-attachments/assets/0cec4dbb-7fb2-47c8-9929-ebf7a3aea5ea)
+
+> [!TIP]
+> `GameEvents` can modify GameEventAttribute `StatComponent` which can be used to trigger event changes
+<br>![image](https://github.com/user-attachments/assets/a9333f2b-f581-4b92-b212-d7bd0b3baf5a)
+
+Actors can attach `Reporter_GameEvents` and define event filter tags. Add Event -> `OnEventStart` / `OnEventEnd`
+<br>![image](https://github.com/user-attachments/assets/920d78cf-a77f-40ed-8f2a-ddd787e7ee86)
+<br>![image](https://github.com/user-attachments/assets/6fd654ca-b925-46fd-87dd-f357de654784)
+
 # Guide Alerts
 A list of alerts to use within above documentation
 > [!NOTE]  
