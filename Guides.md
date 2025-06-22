@@ -382,11 +382,8 @@ Define which `B_Stat` to be modified and `GameplayTags` apply conditions and out
 Ensure variables are constructed using `B_Stat` to interface with modifiers
 <br>![image](https://github.com/user-attachments/assets/2d284bb8-75e4-4f86-a6e0-36f24bdbc876)
 
-Validate if modifiers should be applied using `ShouldModifyValue` and `AffectedStat`
-<br>![image](https://github.com/user-attachments/assets/a53094ba-8977-467b-9d25-ad30cb92bb5d)
-
-Call `ModifyValue` and define which modifier index to use. This example uses `Event` severity as its index
-<br>![image](https://github.com/user-attachments/assets/7e2b03c8-54af-4629-9205-30c1916fcda3)
-
-Push your values into `B_Stat` using `Change`
-<br>![image](https://github.com/user-attachments/assets/b4ab1e2c-e8ce-4543-899c-5542f2d5c2e1)
+Validate modifiers using `ShouldModifyValue` then call `ModifyValue`. Example uses `Event` severity for its index
+- Push your values into `B_Stat` using `Change` if needed
+<br>![image](https://github.com/user-attachments/assets/0baba247-9142-4a5e-8090-62f3c3672402)
+<br>![image](https://github.com/user-attachments/assets/05028403-673a-43f3-910d-4f11e9743e96)
+![image](https://github.com/user-attachments/assets/b4ab1e2c-e8ce-4543-899c-5542f2d5c2e1)
