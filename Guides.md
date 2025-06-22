@@ -405,3 +405,22 @@ Add `MiniGameSimpleStarter` and call `CreateGame`. Game selected is defined by i
 
 Set your `InputController` and `ViewModel` for controls and screen widgets
 <br>![image](https://github.com/user-attachments/assets/ddac5c36-7205-420c-b8cd-260d7631c979)
+
+# Gameplay Effects
+Construct a `GameplayAction` from `GameplayEffectSpecAction`
+- Override `OnActivateAction` and call `ApplyEffects` to apply effects onto  `Subject`
+- Define gameplay effects which are applied based on an `AttributeTag` with possible feedback
+<br>![image](https://github.com/user-attachments/assets/4e580b4c-2821-4d6b-ae02-e18882284e71)
+![image](https://github.com/user-attachments/assets/11e685c4-585f-4500-88dc-c2801a933595)
+
+Create `GameplayAttributeComponent` and add your attributes. Each attribute contains a `GameplayTag` and `Value`
+<br>![image](https://github.com/user-attachments/assets/ced2b807-da6d-4551-b24a-92df3d2bb0b9)
+
+Override `PreAttributeModified` and define modifications for each `Attribute`. Use `AttributeModified` to set its value
+<br>![image](https://github.com/user-attachments/assets/a9f2f9cb-87f4-4cc8-abc6-bb661fa15a21)
+<br>![image](https://github.com/user-attachments/assets/d7e6abca-9da9-4b53-8e37-dc935fa44004)
+
+Create `GameplayEffectFeedbackWrapper` to contain the feedbacks per GameplayEffect applied
+- Select or create `GameplayEffectFeedbackEmitter` & override `GetSpawnLocation` for a particle effect
+<br>![image](https://github.com/user-attachments/assets/6262b926-4432-49a8-b8ad-bb9b24747881)
+<br>![image](https://github.com/user-attachments/assets/b54c6f0a-96c5-4126-8dba-d16c5ab9388f)
