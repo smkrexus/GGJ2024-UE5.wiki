@@ -1,7 +1,7 @@
 ## Core concept
 <sub><sup>The core concept of your game is a simple statement that describes what the player will get to do and what playing the game will be like.</sup></sub>
 
-UNCERTIFIED is a simulation game. Players take control of a chiropractic business and complete various jobs to earn ratings and become popular.
+UNCERTIFIED is a simulation game. Players assume the role of a streamer, whose content focuses on engaging audiences with dares to give chiropractic adjustment at "targeted locations" often at the expense of the victim 🦴 
 
 ## Main features
 ### Design pillars
